@@ -38,6 +38,12 @@
     "title": "HomeLab",
     "services": [
       {
+        "name": "Paylist",
+        "icon": "./icons/paylist.svg",
+        "host": "devhome",
+        "url": "https://paylist.inxw.net"
+      },
+      {
         "name": "Grafana",
         "icon": "./icons/grafana.svg",
         "host": "devhome",
