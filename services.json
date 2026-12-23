@@ -114,6 +114,12 @@
         "icon": "./icons/proxmox.svg",
         "host": "devpve",
         "url": "https://pve.inxw.net"
+      },
+      {
+        "name": "Routa",
+        "icon": "./icons/routa.svg",
+        "host": "devhome",
+        "url": "https://routa.inxw.net"
       }
     ]
   },
@@ -121,9 +127,22 @@
     "title": "ByteDance",
     "services": [
       {
+        "name": "Grafana",
+        "icon": "./icons/grafana.svg",
+        "host": "devbytebox",
+        "url": "https://grafana-bytebox.inxw.net"
+      },
+      {
         "name": "Prometheus",
         "icon": "./icons/prometheus.svg",
-        "url": "http://devbytedevbox.inxw.net:9090"
+        "host": "devbytebox",
+        "url": "https://prometheus-bytebox.inxw.net"
+      },
+      {
+        "name": "Routa",
+        "icon": "./icons/routa.svg",
+        "host": "devbytebox",
+        "url": "https://routa-bytebox.inxw.net"
       }
     ]
   },
