@@ -98,18 +98,6 @@
         "url": "https://ddns.inxw.net"
       },
       {
-        "name": "NekoMaster",
-        "icon": "./icons/neko-master.png",
-        "host": "devhome",
-        "url": "http://devhome.home-env.nxw.name:20482"
-      },
-      {
-        "name": "Calends",
-        "icon": "./icons/calends.svg",
-        "host": "devhome",
-        "url": "https://calends.inxw.net"
-      },
-      {
         "name": "ProxmoxVE",
         "icon": "./icons/proxmox.svg",
         "host": "devpve",
@@ -120,6 +108,11 @@
         "icon": "./icons/routa.svg",
         "host": "devhome",
         "url": "https://routa.inxw.net"
+      },
+      {
+        "name": "HomeAssistant",
+        "icon": "./icons/homeassistant.svg",
+        "url": "https://homeassistant.inxw.net"
       }
     ]
   },
