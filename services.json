@@ -112,6 +112,7 @@
       {
         "name": "HomeAssistant",
         "icon": "./icons/homeassistant.svg",
+        "host": "devhome",
         "url": "https://homeassistant.inxw.net"
       }
     ]
